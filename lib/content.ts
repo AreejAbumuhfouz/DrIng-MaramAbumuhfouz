@@ -5,13 +5,14 @@ export const locales = ['en', 'de'] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = 'en';
 
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://maram-abumuhfouz.com').replace(/\/$/, '');
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.dr-marammuhfouz.com').replace(/\/$/, '');
 
 export const person = {
   name: 'Maram Abu-Muhfouz',
   title: 'Dr.-Ing.',
   fullName: 'Dr.-Ing. Maram Abu-Muhfouz',
   email: 'marammuhfouz@outlook.com',
+  website: 'https://www.dr-marammuhfouz.com',
   linkedin: 'https://www.linkedin.com/in/maram-abumuhfouz/',
   location: 'Düsseldorf, Deutschland',
   dissertationUrl: 'https://publications.rwth-aachen.de/record/1019384',
@@ -133,8 +134,8 @@ const de = {
     materials: ['β-FeSi₂-Dünnschichten (~800 nm)', 'DC-Sputtern (PVD)', 'Edelstahl 304SS', 'Si (100)', 'Saphir Al₂O₃ (0001)', 'Konfokale Lasermikroskopie', 'Spherical Indexing'],
   },
   projects: {
-    kicker: 'Projekte',
-    title: 'Weitere Forschungsprojekte',
+    kicker: 'Projekt 2 · Masterarbeit',
+    title: 'Masterforschung',
     items: [
       {
         n: '02', tag: 'Masterarbeit · KIT & JUST', t: 'Upconversion-Kristalle für Perowskit-Solarzellen',
@@ -147,30 +148,6 @@ const de = {
         img: '/research/setup.png', cap: 'Messaufbau: 976-nm-Laser, weiße LED und UC-Kristall',
         img2: '/research/jv.png', cap2: 'J-V-Kurven mit 100-cm- und 50-cm-Linse',
         tools: 'Bester von 12 Kristallen: BaF₂ : 15% Yb³⁺, 2% Er³⁺ · Experiment und Modellierung stimmen überein',
-      },
-      {
-        n: '03', tag: 'Perowskit-Dünnschichten · MPIE', t: 'Bleifreie Cs₂AgBiBr₆-Schichten durch planares Heißpressen',
-        d: 'Schichten aus DMSO und DMF:DMSO (2:8) wurden mit einem flachen Stempel bei 100 bar und bis zu 240 °C gepresst (PHP). Danach: größere Körner, eine dichte, ebene Oberfläche und schärfere XRD-Reflexe. EBSD zeigt, dass das Pressen die Textur bis zu 10-fach verstärkt und das Lösungsmittel die Orientierung bestimmt: DMSO → (111), DMF → (001).',
-        stats: [
-          { v: '2,67 → 26,5', l: 'Texturmaximum (DMSO), gepresst' },
-          { v: '87,7%', l: '111 ∥ ND im gepressten DMSO-Film' },
-          { v: '62,4%', l: '001 ∥ ND im gepressten DMF-Film' },
-        ],
-        img: '/research/php.png', cap: 'SEM und XRD vor und nach dem Heißpressen',
-        img2: '/research/texture.png', cap2: 'EBSD: Polfiguren, Orientierungskarten und Volumenanteile',
-        tools: 'SEM · XRD · EBSD-Polfiguren · 100 bar · 150–240 °C',
-      },
-      {
-        n: '04', tag: 'COMSOL-Simulation', t: 'Gekoppelte optoelektronische Simulation einer Perowskit-Zelle',
-        d: 'Ein Modell verknüpft Lichtabsorption, Ladungstransport und Wärme im Schichtstapel ITO / ZnO / MAPbI₃ / Spiro-OMeTAD / Au über 24 h (1D → 2D → 3D): Optik → G(x), Drift-Diffusion mit Rekombination → J-V, Wärmeleitung → T(x,t).',
-        stats: [
-          { v: 'Optik', l: 'Absorption → Generationsrate G(x)' },
-          { v: 'Elektrik', l: 'Drift-Diffusion, Rekombination, J-V' },
-          { v: 'Thermik', l: 'Joule- und Rekombinationswärme, T(x,t)' },
-        ],
-        img: '/research/comsol.png', cap: 'Gleichungen, Randbedingungen, Kopplung und Workflow in COMSOL',
-        img2: '', cap2: '',
-        tools: 'Wave Optics · Semiconductor · Heat Transfer · Referenzergebnisse nach Makableh et al., Solar Energy 202 (2020)',
       },
     ],
   },
@@ -386,8 +363,8 @@ const en: Dict = {
     materials: ['β-FeSi₂ thin films (~800 nm)', 'DC sputtering (PVD)', '304 stainless steel', 'Si (100)', 'Sapphire Al₂O₃ (0001)', 'Confocal laser microscopy', 'Spherical indexing'],
   },
   projects: {
-    kicker: 'Projects',
-    title: 'Further research projects',
+    kicker: 'Project 2 · Master’s Thesis',
+    title: 'Master’s Research',
     items: [
       {
         n: '02', tag: 'Master’s thesis · KIT & JUST', t: 'Up-conversion Crystals for Perovskite Solar Cells',
@@ -400,30 +377,6 @@ const en: Dict = {
         img: '/research/setup.png', cap: 'Measurement setup: 976 nm laser, white LED and UC crystal',
         img2: '/research/jv.png', cap2: 'J-V curves with 100 cm and 50 cm lens',
         tools: 'Best of 12 crystals: BaF₂ : 15% Yb³⁺, 2% Er³⁺ · experiment and model agree',
-      },
-      {
-        n: '03', tag: 'Perovskite thin films · MPIE', t: 'Lead-free Cs₂AgBiBr₆ Films by Planar Hot Pressing',
-        d: 'Films from DMSO and DMF:DMSO (2:8) were pressed with a flat stamp at 100 bar and up to 240 °C (PHP). Result: larger grains, a dense, flat surface and sharper XRD reflections. EBSD shows that pressing sharpens the texture up to 10× and the solvent selects the orientation: DMSO → (111), DMF → (001).',
-        stats: [
-          { v: '2.67 → 26.5', l: 'texture maximum (DMSO), compressed' },
-          { v: '87.7%', l: '111 ∥ ND in compressed DMSO film' },
-          { v: '62.4%', l: '001 ∥ ND in compressed DMF film' },
-        ],
-        img: '/research/php.png', cap: 'SEM and XRD before and after hot pressing',
-        img2: '/research/texture.png', cap2: 'EBSD: pole figures, orientation maps and volume fractions',
-        tools: 'SEM · XRD · EBSD pole figures · 100 bar · 150–240 °C',
-      },
-      {
-        n: '04', tag: 'COMSOL simulation', t: 'Coupled Optoelectronic Simulation of a Perovskite Cell',
-        d: 'One model links light absorption, charge transport and heat in an ITO / ZnO / MAPbI₃ / Spiro-OMeTAD / Au stack over 24 h (1D → 2D → 3D): optics → G(x), drift-diffusion with recombination → J-V, heat transfer → T(x,t).',
-        stats: [
-          { v: 'Optics', l: 'absorption → generation rate G(x)' },
-          { v: 'Electrical', l: 'drift-diffusion, recombination, J-V' },
-          { v: 'Thermal', l: 'Joule and recombination heat, T(x,t)' },
-        ],
-        img: '/research/comsol.png', cap: 'Equations, boundary conditions, coupling and workflow in COMSOL',
-        img2: '', cap2: '',
-        tools: 'Wave Optics · Semiconductor · Heat Transfer · reference results after Makableh et al., Solar Energy 202 (2020)',
       },
     ],
   },

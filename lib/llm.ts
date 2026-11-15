@@ -35,6 +35,7 @@ ${t.projects.items.map((p) => `- Project ${Number(p.n)} – ${p.t}: ${p.stats.ma
 - [Talk, MSE Congress 2022](${person.talkUrl})
 
 ## Contact
+- Website: ${person.website}
 - Email: ${person.email}
 - LinkedIn: ${person.linkedin}
 `;
@@ -75,6 +76,6 @@ ${sec(t.activities.awardsTitle, t.activities.awards.map((a) => `- ${a.y}: ${a.t}
 ${sec(t.activities.pubsTitle, t.activities.pubs.map((p) => `- ${p}`).join('\n'))}
 ${sec('FAQ', t.faq.items.map((f) => `**${f.q}**\n${f.a}`).join('\n\n'))}
 ${sec('Kurzprofil (Deutsch)', `${de.hero.eyebrow}. ${de.profile.text}\n\nDissertation: ${de.research.thesis}`)}
-${sec('Contact', `- Email: ${person.email}\n- LinkedIn: ${person.linkedin}\n- Location: Düsseldorf, Germany\n- Dissertation: ${person.dissertationUrl}`)}
+${sec('Contact', `- Website: ${person.website}\n- Email: ${person.email}\n- LinkedIn: ${person.linkedin}\n- Location: Düsseldorf, Germany\n- Dissertation: ${person.dissertationUrl}`)}
 `;
 }

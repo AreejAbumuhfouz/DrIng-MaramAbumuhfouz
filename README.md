@@ -11,10 +11,10 @@ npm run build && npm start
 ```
 
 ## Before going live
-1. **Domain**: set `NEXT_PUBLIC_SITE_URL=https://your-domain.com` (Vercel → Environment Variables, see `.env.example`). It is used for canonical URLs, hreflang, sitemap, OG image and JSON-LD.
+1. **Domain**: the site lives at https://www.dr-marammuhfouz.com (already the default; override with `NEXT_PUBLIC_SITE_URL`) (Vercel → Environment Variables, see `.env.example`). It is used for canonical URLs, hreflang, sitemap, OG image and JSON-LD.
 2. **LinkedIn**: set in `lib/content.ts` (`person.linkedin`).
 3. **CV**: put the PDF at `public/cv/Maram_Abu-Muhfouz_CV.pdf`.
-4. **Research images** live in `public/research/` (PhD, perovskite and COMSOL projects). Replace a file with the same name to update it.
+4. **Research images** live in `public/research/` (PhD and master’s research). Replace a file with the same name to update it.
 5. **Impressum / Datenschutz**: a public site in Germany needs an Impressum and a privacy notice.
 
 ## Where to edit things
@@ -40,7 +40,7 @@ npm run build && npm start
 **In every page:** title, description, keywords, canonical, hreflang (`en`, `de`, `x-default`), Open Graph (profile), Twitter card,
 geo meta tags (Düsseldorf), `<link rel="alternate" type="text/plain">` to llms.txt, and JSON-LD:
 `Person` (occupation, credential, alumni, awards), `WebSite`, `ProfilePage`, `BreadcrumbList`, `Thesis`,
-`ItemList` of 4 `ResearchProject`s and `FAQPage`. Semantic HTML, alt texts, skip link, reduced-motion support.
+`ItemList` of `ResearchProject`s and `FAQPage`. Semantic HTML, alt texts, skip link, reduced-motion support.
 
 **After going live:** add the site in Google Search Console and Bing Webmaster Tools, paste the verification codes into the
 environment variables (see `.env.example`) and submit `/sitemap.xml`.

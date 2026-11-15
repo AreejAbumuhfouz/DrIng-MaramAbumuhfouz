@@ -3,7 +3,7 @@ import { SITE_URL, locales } from '@/lib/content';
 
 const images = [
   '/logo.png', '/research/route.png', '/research/thickness.png', '/research/phase.png', '/research/ipf.png',
-  '/research/sem_full.png', '/research/setup.png', '/research/jv.png', '/research/php.png', '/research/texture.png', '/research/comsol.png',
+  '/research/sem_full.png', '/research/setup.png', '/research/jv.png',
 ].map((p) => `${SITE_URL}${p}`);
 
 export default function sitemap(): MetadataRoute.Sitemap {

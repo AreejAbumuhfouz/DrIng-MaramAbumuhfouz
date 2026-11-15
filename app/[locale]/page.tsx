@@ -33,7 +33,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         url,
         image: `${SITE_URL}/logo.png`,
         email: `mailto:${person.email}`,
-        sameAs: [person.linkedin, person.dissertationUrl],
+        sameAs: [person.website, person.linkedin, person.dissertationUrl],
         address: { '@type': 'PostalAddress', addressLocality: 'Düsseldorf', addressRegion: 'NRW', addressCountry: 'DE' },
         hasOccupation: { '@type': 'Occupation', name: 'Process Engineer – Research & Development', occupationLocation: { '@type': 'Country', name: 'Germany' }, skills: t.hero.keywords.join(', ') },
         hasCredential: { '@type': 'EducationalOccupationalCredential', credentialCategory: 'degree', name: 'PhD in Materials Engineering (Dr.-Ing.)', recognizedBy: { '@type': 'CollegeOrUniversity', name: 'RWTH Aachen University' } },

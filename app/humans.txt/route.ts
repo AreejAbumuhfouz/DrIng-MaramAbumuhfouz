@@ -5,6 +5,7 @@ export const dynamic = 'force-static';
 export function GET() {
   const body = `/* TEAM */
 Portfolio owner: ${person.fullName}
+Website: ${person.website}
 Contact: ${person.email}
 LinkedIn: ${person.linkedin}
 From: Düsseldorf, Germany

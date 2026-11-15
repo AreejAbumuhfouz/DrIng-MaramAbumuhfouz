@@ -12,7 +12,7 @@ Allow: /
 # Machine-readable summaries:
 #   ${SITE_URL}/llms.txt
 #   ${SITE_URL}/llms-full.txt
-# Research figures belong to their authors; reference results on the COMSOL slide are from Makableh et al., Solar Energy 202 (2020).
+# Research figures belong to their authors.
 `;
   return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }
