@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import {
   ArrowRight, Award, BookOpen, CheckCircle2, Download, ExternalLink, GraduationCap, Mail, MapPin,
-  Mic, PlayCircle, Sparkles, SunMedium, TrendingUp, Users, Layers, Thermometer, LineChart, SearchCheck,
+  Mic, PlayCircle, Sparkles, TrendingUp, Users, Layers, Thermometer, LineChart, SearchCheck,
 } from 'lucide-react';
 import { Navigation } from '@/components/Navigation';
 import Image from 'next/image';
@@ -45,7 +45,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           { '@type': 'CollegeOrUniversity', name: "Al-Balqa' Applied University" },
         ],
         worksFor: { '@type': 'ResearchOrganization', name: 'Max-Planck-Institut für Nachhaltige Materialien GmbH' },
-        knowsAbout: ['Solar PV system design', 'Photovoltaic energy yield simulation', 'Materials engineering', 'Perovskite solar cells', 'Up-conversion', 'Spherical indexing', 'Thin films', 'β-FeSi2', 'EBSD', 'XRD', 'Electron microscopy', 'Sputtering', 'PVD', 'Photovoltaics', 'Process development', 'COMSOL', 'MATLAB', 'Python'],
+        knowsAbout: ['Materials engineering', 'Perovskite solar cells', 'Up-conversion', 'Spherical indexing', 'Thin films', 'β-FeSi2', 'EBSD', 'XRD', 'Electron microscopy', 'Sputtering', 'PVD', 'Photovoltaics', 'Process development', 'COMSOL', 'MATLAB', 'Python'],
         knowsLanguage: ['de', 'en', 'ar'],
         award: t.activities.awards.map((a) => `${a.t} (${a.y})`),
       },
@@ -325,79 +325,6 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
               ))}
             </div>
           </div>
-        </section>
-
-        {/* SOLAR PV ENGINEERING */}
-        <section id="engineering" className="container-x py-20 sm:py-28">
-          <Reveal>
-            <p className="kicker">{t.engineering.kicker}</p>
-            <h2 className="h2">{t.engineering.title}</h2>
-            <p className="mt-5 max-w-3xl text-lg leading-relaxed text-navy-700/80 dark:text-slate-400">{t.engineering.intro}</p>
-          </Reveal>
-          <div className="mt-8 grid gap-3 sm:grid-cols-3">
-            {t.engineering.stats.map((s, i) => (
-              <Reveal key={s.l} delay={0.06 * i} className="card p-5">
-                <p className="font-display text-3xl font-bold text-gradient">{s.v}</p>
-                <p className="mt-1 text-sm text-navy-700/80 dark:text-slate-400">{s.l}</p>
-              </Reveal>
-            ))}
-          </div>
-          <div className="mt-8 grid gap-5 md:grid-cols-2">
-            {t.engineering.items.map((p, i) => (
-              <Reveal key={p.t} as="article" delay={0.05 * (i % 2)} className={`card flex flex-col overflow-hidden ${i === 0 ? 'md:col-span-2' : ''}`}>
-                <div className={`grid h-full ${p.img && i === 0 ? 'md:grid-cols-[1fr_1.1fr]' : ''}`}>
-                  {p.img ? (
-                    <div className={`relative bg-white ${i === 0 ? 'aspect-square md:aspect-auto md:min-h-[420px]' : 'aspect-[16/10]'}`}>
-                      <Image src={p.img} alt={p.cap} fill sizes="(min-width:768px) 50vw, 100vw" className="object-contain p-3" />
-                    </div>
-                  ) : (
-                    <div aria-hidden className="relative grid aspect-[16/10] place-items-center overflow-hidden bg-gradient-to-br from-navy-800 via-navy-900 to-teal-600">
-                      <div className="grid-bg absolute inset-0 opacity-40" />
-                      <div className="relative text-center text-white">
-                        <SunMedium className="mx-auto h-12 w-12 text-amber-300" />
-                        <p className="mt-3 font-display text-5xl font-bold">{p.size}</p>
-                        <p className="mt-1 text-sm uppercase tracking-widest text-teal-300">{p.sector}</p>
-                      </div>
-                    </div>
-                  )}
-                  <div className="flex flex-col p-6 sm:p-7">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="rounded-full bg-amber/20 px-3 py-1 font-display text-sm font-bold text-navy-800 dark:text-amber-200">{p.size}</span>
-                      <span className="rounded-full bg-teal/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-teal-600 dark:text-teal-300">{p.sector}</span>
-                      {p.year !== '—' && <span className="text-xs font-semibold text-navy-700/60 dark:text-slate-500">{p.year}</span>}
-                    </div>
-                    <h3 className="mt-4 font-display text-xl font-bold text-navy-800 sm:text-2xl dark:text-white">{p.t}</h3>
-                    <p className="mt-2 text-sm leading-relaxed text-navy-700/80 dark:text-slate-400">{p.d}</p>
-                    <ul className="mt-4 space-y-1.5">
-                      {p.facts.map((f) => (
-                        <li key={f} className="flex gap-2 text-sm text-navy-800 dark:text-slate-200"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber" />{f}</li>
-                      ))}
-                    </ul>
-                    {p.img && <p className="mt-auto pt-4 text-xs text-navy-700/60 dark:text-slate-500">{p.cap}</p>}
-                  </div>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-          <Reveal className="mt-14"><h3 className="font-display text-2xl font-bold text-navy-800 sm:text-3xl dark:text-white">{t.engineering.teamTitle}</h3></Reveal>
-          <div className="mt-6 grid gap-5 md:grid-cols-2">
-            {t.engineering.team.map((p, i) => (
-              <Reveal key={p.t} as="article" delay={0.06 * i} className="card flex flex-col p-6 sm:p-7">
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-navy-800 px-3 py-1 text-xs font-semibold text-white dark:bg-teal-400 dark:text-navy-950"><Users size={13} aria-hidden /> {p.tag}</span>
-                </div>
-                <h4 className="mt-4 font-display text-xl font-bold text-navy-800 sm:text-2xl dark:text-white">{p.t}</h4>
-                <p className="mt-1 text-sm font-medium text-teal-600 dark:text-teal-300">{p.ctx}</p>
-                <p className="mt-3 text-sm leading-relaxed text-navy-700/80 dark:text-slate-400">{p.d}</p>
-                <ul className="mt-4 space-y-1.5">
-                  {p.facts.map((f) => (
-                    <li key={f} className="flex gap-2 text-sm text-navy-800 dark:text-slate-200"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber" />{f}</li>
-                  ))}
-                </ul>
-              </Reveal>
-            ))}
-          </div>
-          <p className="mt-6 text-xs text-navy-700/60 dark:text-slate-500">{t.engineering.note}</p>
         </section>
 
         {/* RELEVANCE */}

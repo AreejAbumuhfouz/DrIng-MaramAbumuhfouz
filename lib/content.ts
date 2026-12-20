@@ -45,7 +45,7 @@ const de = {
       'Max-Planck-Institut', 'Düsseldorf',
     ],
   },
-  nav: { home: 'Start', profile: 'Profil', research: 'Promotion', projects: 'Projekte', engineering: 'Solar', experience: 'Erfahrung', contact: 'Kontakt' },
+  nav: { home: 'Start', profile: 'Profil', research: 'Promotion', projects: 'Projekte', experience: 'Erfahrung', contact: 'Kontakt' },
   ui: {
     theme: 'Design wechseln', language: 'Sprache', downloadCv: 'Lebenslauf (PDF)', contactMe: 'Kontakt aufnehmen',
     viewThesis: 'Dissertation ansehen', watchTalk: 'Vortrag ansehen (MSE 2022)', skip: 'Zum Inhalt springen',
@@ -150,63 +150,6 @@ const de = {
         tools: 'Bester von 12 Kristallen: BaF₂ : 15% Yb³⁺, 2% Er³⁺ · Experiment und Modellierung stimmen überein',
       },
     ],
-  },
-  engineering: {
-    kicker: 'Industrieprojekte · Photovoltaik-Planung',
-    title: 'Planung von PV-Anlagen',
-    intro:
-      'Vor ihrer Forschungslaufbahn plante Maram netzgekoppelte Photovoltaikanlagen in Jordanien – von einer 3,6-kWp-Hausanlage bis zu einem 1,2-MWp-Industriekraftwerk: Standortlayout, String- und Wechselrichterauslegung, Ertragssimulation und technische Angebote.',
-    stats: [
-      { v: '1,2 MWp', l: 'größte geplante Anlage' },
-      { v: '5', l: 'Projekttypen: Industrie, Gewerbe, Carport, Moschee, Wohnhaus' },
-      { v: '2,15 GWh', l: 'erwarteter Jahresertrag der größten Anlage' },
-    ],
-    items: [
-      {
-        t: 'Industrielle Dach- und Aufständerungsanlage', size: '1,2 MWp', year: '2016', sector: 'Industrie',
-        d: '3.762 Module à 320 Wp in 17 Dach- und aufgeständerten Feldern, mit Unterkonstruktionen aus Aluminium und verzinktem Stahl.',
-        facts: ['≈ 2.154 MWh / Jahr erwartet', '17 Felder · ABB-TRIO-Stringwechselrichter', 'Neigungswinkel 5°, 10° und 15°'],
-        img: '/pv/industrial-1-2mwp-zones.png', cap: 'Lageplan der 17 Modulfelder',
-      },
-      {
-        t: 'Gewerbliche Dachanlage', size: '50,8 kWp', year: '—', sector: 'Gewerbe',
-        d: '164 Module auf zwei Dachflächen mit zwei SMA-Sunny-Tripower-Wechselrichtern, monatlich simuliert.',
-        facts: ['84.370 kWh / Jahr', 'Performance Ratio 82,1%', '1.680 kWh/kWp/Jahr'],
-        img: '/pv/commercial-50kwp-3d-layout.png', cap: '3D-Lageplan des PV-Generators',
-      },
-      {
-        t: 'Netzgekoppelte Anlage für eine Moschee', size: '30,2 kWp', year: '2016', sector: 'Öffentliches Gebäude',
-        d: '96 Module à 315 Wp auf mehreren Dachebenen, ausgelegt auf den Großteil des Strombedarfs der Moschee.',
-        facts: ['52.461 kWh / Jahr', 'Deckt ≈ 85% des Verbrauchs', 'Neigung 10° · ABB-TRIO-27.6-Wechselrichter'],
-        img: '/pv/mosque-30kwp-layout.png', cap: 'Dachlayout mit Aufständerungshöhen',
-      },
-      {
-        t: 'PV-Anlage für ein Wohnhaus', size: '3,6 kWp', year: '—', sector: 'Wohnhaus',
-        d: 'Einphasige Hausanlage mit vollständigem Schutzkonzept: DC-Erdung, FI-Schalter, LS-Schalter und Hauptschalter.',
-        facts: ['13 × JA Solar 310 W', 'KOSTAL-Wechselrichter 3,6 kW', 'Einpoliges Schaltbild'],
-        img: '/pv/residential-3-6kwp-sld.png', cap: 'Einpoliges Schaltbild der 3,6-kWp-Anlage',
-      },
-      {
-        t: 'Gewerbliche Carport-Anlage', size: '91,5 kWp', year: '2017', sector: 'Gewerbe',
-        d: 'Netzgekoppelter Carport (4,5 m Höhe), angeboten in drei Ausbaustufen mit 21,3, 29,6 und 40,6 kWp, ausgelegt auf die Zähler des Kunden.',
-        facts: ['1.560 kWh/kWp/Jahr spezifischer Ertrag', 'Wechselrichter von KOSTAL, ABB und SMA', 'Azimut 20°, Neigung 5°'],
-        img: '', cap: '',
-      },
-    ],
-    teamTitle: 'Teamprojekte · Erneuerbare Energien',
-    team: [
-      {
-        t: 'Industrielles Energieaudit', tag: 'Teamprojekt · 2017', ctx: 'Kurs Energiemanagement, University of Jordan',
-        d: 'Energieaudit einer großen Kunststoff- und Reinigungsmittelfabrik in Mafraq (95.000 m²): Begehung, Analyse von Stromrechnungen und Lasten, Energiesparmaßnahmen, vier Auswahlszenarien und ein Umsetzungsplan.',
-        facts: ['Aufschlüsselung von Energieverbrauch und -kosten', 'Effizienz- und Erneuerbare-Energien-Optionen', 'Maßnahmenplan mit festem Energieteam'],
-      },
-      {
-        t: 'Wettereinflüsse auf PV-Anlagen', tag: 'Teamprojekt · 2018', ctx: 'Kurs Photovoltaik, University of Jordan & TU Dresden',
-        d: 'Untersuchung, wie Hitze und Staub den PV-Ertrag senken – von der Zelle bis zur Anlage – mit Felddaten aus dem Nahen Osten und Gegenmaßnahmen.',
-        facts: ['Staub kann den Ertrag um bis zu 60% senken', 'Temperatur-, Kabel- und Diodenverluste', 'Neigung, Reinigung und Nachführung als Abhilfe'],
-      },
-    ],
-    note: 'Kundennamen und kaufmännische Angaben sind aus Vertraulichkeitsgründen ausgelassen.',
   },
   relevance: {
     kicker: 'Bezug zur Position',
@@ -331,7 +274,7 @@ const en: Dict = {
       'Max Planck Institute', 'Düsseldorf',
     ],
   },
-  nav: { home: 'Home', profile: 'Profile', research: 'PhD', projects: 'Projects', engineering: 'Solar', experience: 'Experience', contact: 'Contact' },
+  nav: { home: 'Home', profile: 'Profile', research: 'PhD', projects: 'Projects', experience: 'Experience', contact: 'Contact' },
   ui: {
     theme: 'Toggle theme', language: 'Language', downloadCv: 'Download CV (PDF)', contactMe: 'Get in touch',
     viewThesis: 'View dissertation', watchTalk: 'Watch talk (MSE 2022)', skip: 'Skip to content',
@@ -436,63 +379,6 @@ const en: Dict = {
         tools: 'Best of 12 crystals: BaF₂ : 15% Yb³⁺, 2% Er³⁺ · experiment and model agree',
       },
     ],
-  },
-  engineering: {
-    kicker: 'Industry Projects · Solar PV Engineering',
-    title: 'Solar PV System Design',
-    intro:
-      'Before her research career, Maram designed grid-connected photovoltaic systems in Jordan – from a 3.6 kWp home system to a 1.2 MWp industrial plant: site layout, string and inverter sizing, energy-yield simulation and technical proposals.',
-    stats: [
-      { v: '1.2 MWp', l: 'largest system designed' },
-      { v: '5', l: 'project types: industrial, commercial, carport, mosque, residential' },
-      { v: '2.15 GWh', l: 'expected yearly yield of the largest plant' },
-    ],
-    items: [
-      {
-        t: 'Industrial rooftop & elevated PV plant', size: '1.2 MWp', year: '2016', sector: 'Industrial',
-        d: '3,762 × 320 Wp modules split over 17 rooftop and elevated zones, with aluminium and galvanised-steel mounting structures.',
-        facts: ['≈ 2,154 MWh / year expected', '17 zones · ABB TRIO string inverters', 'Tilt angles 5°, 10° and 15°'],
-        img: '/pv/industrial-1-2mwp-zones.png', cap: 'Zone map of the 17 array fields',
-      },
-      {
-        t: 'Commercial rooftop system', size: '50.8 kWp', year: '—', sector: 'Commercial',
-        d: '164 modules on two roof faces with two SMA Sunny Tripower inverters, simulated month by month.',
-        facts: ['84,370 kWh / year', 'Performance ratio 82.1%', '1,680 kWh/kWp/year'],
-        img: '/pv/commercial-50kwp-3d-layout.png', cap: '3D site layout of the PV array',
-      },
-      {
-        t: 'Mosque on-grid PV system', size: '30.2 kWp', year: '2016', sector: 'Public building',
-        d: '96 × 315 Wp modules on several roof levels, designed to cover most of the mosque’s electricity demand.',
-        facts: ['52,461 kWh / year', 'Covers ≈ 85% of consumption', 'Tilt 10° · ABB TRIO-27.6 inverter'],
-        img: '/pv/mosque-30kwp-layout.png', cap: 'Roof layout with array elevations',
-      },
-      {
-        t: 'Residential PV system', size: '3.6 kWp', year: '—', sector: 'Residential',
-        d: 'Single-phase home system with full protection design: DC earthing, RCCB, MCB and main breaker.',
-        facts: ['13 × JA Solar 310 W modules', 'KOSTAL 3.6 kW inverter', 'Single-line diagram'],
-        img: '/pv/residential-3-6kwp-sld.png', cap: 'Single-line diagram of the 3.6 kWp system',
-      },
-      {
-        t: 'Commercial carport system', size: '91.5 kWp', year: '2017', sector: 'Commercial',
-        d: 'Grid-tied carport (4.5 m height) offered in three phases of 21.3, 29.6 and 40.6 kWp, sized against the client’s meters.',
-        facts: ['1,560 kWh/kWp/year specific yield', 'KOSTAL, ABB and SMA inverters', 'Azimuth 20°, tilt 5°'],
-        img: '', cap: '',
-      },
-    ],
-    teamTitle: 'Team projects · Renewable energy',
-    team: [
-      {
-        t: 'Industrial energy audit', tag: 'Team project · 2017', ctx: 'Energy Management course, University of Jordan',
-        d: 'Energy audit of a large plastics and detergents factory in Mafraq (95,000 m² site): site visit, utility-bill and load analysis, energy-management opportunities, four selection scenarios and an implementation action plan.',
-        facts: ['Energy-use and cost breakdown', 'Efficiency and renewable-energy options', 'Action plan with a permanent energy team'],
-      },
-      {
-        t: 'Weather effects on PV systems', tag: 'Team project · 2018', ctx: 'Photovoltaic course, University of Jordan & TU Dresden',
-        d: 'Study of how heat and dust reduce PV output – from cell to plant level – with field data from the Middle East and mitigation measures.',
-        facts: ['Dust can cut output by up to 60%', 'Temperature, cable and diode losses', 'Tilt, cleaning and tracking as remedies'],
-      },
-    ],
-    note: 'Client names and commercial figures are omitted for confidentiality.',
   },
   relevance: {
     kicker: 'Relevance to the Role',
