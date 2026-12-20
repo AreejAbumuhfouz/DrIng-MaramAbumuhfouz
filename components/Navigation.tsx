@@ -4,10 +4,10 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { useTheme } from 'next-themes';
-import { Briefcase, FlaskConical, Home, Layers, Mail, Moon, Sun, User } from 'lucide-react';
+import { Briefcase, FlaskConical, Home, Layers, Mail, Moon, Sun, SunMedium, User } from 'lucide-react';
 import type { Locale } from '@/lib/content';
 
-const icons = { home: Home, profile: User, research: FlaskConical, projects: Layers, experience: Briefcase, contact: Mail };
+const icons = { home: Home, profile: User, research: FlaskConical, projects: Layers, engineering: SunMedium, experience: Briefcase, contact: Mail };
 type Key = keyof typeof icons;
 const keys = Object.keys(icons) as Key[];
 
@@ -72,7 +72,7 @@ export function Navigation({ locale, labels, ui }: { locale: Locale; labels: Rec
                   return (
                     <li key={k} className="relative">
                       <a href={`#${k}`} aria-current={on ? 'true' : undefined}
-                        className={`relative z-10 block rounded-full px-4 py-2 text-sm font-semibold transition ${on ? 'text-white dark:text-navy-950' : 'text-navy-700 hover:text-teal-600 dark:text-slate-300 dark:hover:text-teal-300'}`}>
+                        className={`relative z-10 block rounded-full px-3 py-2 text-sm font-semibold xl:px-4 transition ${on ? 'text-white dark:text-navy-950' : 'text-navy-700 hover:text-teal-600 dark:text-slate-300 dark:hover:text-teal-300'}`}>
                         {labels[k]}
                       </a>
                       {on && <motion.span layoutId="top-pill" transition={{ type: 'spring', stiffness: 420, damping: 34 }} className="absolute inset-0 rounded-full bg-gradient-to-r from-navy-800 to-teal-600 dark:from-teal-400 dark:to-amber-400" />}
