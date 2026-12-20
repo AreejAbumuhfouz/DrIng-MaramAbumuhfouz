@@ -379,6 +379,24 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
               </Reveal>
             ))}
           </div>
+          <Reveal className="mt-14"><h3 className="font-display text-2xl font-bold text-navy-800 sm:text-3xl dark:text-white">{t.engineering.teamTitle}</h3></Reveal>
+          <div className="mt-6 grid gap-5 md:grid-cols-2">
+            {t.engineering.team.map((p, i) => (
+              <Reveal key={p.t} as="article" delay={0.06 * i} className="card flex flex-col p-6 sm:p-7">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-navy-800 px-3 py-1 text-xs font-semibold text-white dark:bg-teal-400 dark:text-navy-950"><Users size={13} aria-hidden /> {p.tag}</span>
+                </div>
+                <h4 className="mt-4 font-display text-xl font-bold text-navy-800 sm:text-2xl dark:text-white">{p.t}</h4>
+                <p className="mt-1 text-sm font-medium text-teal-600 dark:text-teal-300">{p.ctx}</p>
+                <p className="mt-3 text-sm leading-relaxed text-navy-700/80 dark:text-slate-400">{p.d}</p>
+                <ul className="mt-4 space-y-1.5">
+                  {p.facts.map((f) => (
+                    <li key={f} className="flex gap-2 text-sm text-navy-800 dark:text-slate-200"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber" />{f}</li>
+                  ))}
+                </ul>
+              </Reveal>
+            ))}
+          </div>
           <p className="mt-6 text-xs text-navy-700/60 dark:text-slate-500">{t.engineering.note}</p>
         </section>
 

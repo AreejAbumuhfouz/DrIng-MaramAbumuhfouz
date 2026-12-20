@@ -29,6 +29,7 @@ ${t.projects.items.map((p) => `- Project ${Number(p.n)} – ${p.t}: ${p.stats.ma
 
 ## Solar PV engineering (industry)
 ${t.engineering.items.map((p) => `- ${p.t} (${p.size}, ${p.sector}): ${p.facts.join('; ')}.`).join('\n')}
+${t.engineering.team.map((p) => `- ${p.t} (${p.tag}, ${p.ctx}): ${p.facts.join('; ')}.`).join('\n')}
 
 ## Pages
 - [English portfolio (default)](${SITE_URL}/en)
@@ -70,7 +71,7 @@ ${r.notes.map((n) => `- ${n}`).join('\n')}
 ${r.route.map((s) => `- ${s.t}: ${s.d}`).join('\n')}`)}
 ${sec(t.methods.title, `${t.methods.items.map((m) => `- **${m.k}** – ${m.t}: ${m.d}`).join('\n')}\n\n${t.methods.materialsTitle}: ${t.methods.materials.join(', ')}`)}
 ${t.projects.items.map((p) => sec(`Project ${Number(p.n)} – ${p.t} (${p.tag})`, `${p.d}\n\n${p.stats.map((s) => `- ${s.v} – ${s.l}`).join('\n')}\n- ${p.tools}`)).join('')}
-${sec(t.engineering.title, `${t.engineering.intro}\n\n${t.engineering.items.map((p) => `### ${p.t} – ${p.size} (${p.sector}${p.year !== '—' ? `, ${p.year}` : ''})\n${p.d}\n${p.facts.map((f) => `- ${f}`).join('\n')}`).join('\n\n')}\n\n${t.engineering.note}`)}
+${sec(t.engineering.title, `${t.engineering.intro}\n\n${t.engineering.items.map((p) => `### ${p.t} – ${p.size} (${p.sector}${p.year !== '—' ? `, ${p.year}` : ''})\n${p.d}\n${p.facts.map((f) => `- ${f}`).join('\n')}`).join('\n\n')}\n\n### ${t.engineering.teamTitle}\n${t.engineering.team.map((p) => `- **${p.t}** (${p.tag}, ${p.ctx}): ${p.d}`).join('\n')}\n\n${t.engineering.note}`)}
 ${sec(t.relevance.title, `${t.relevance.items.map((i) => `- **${i.t}:** ${i.d}`).join('\n')}\n- **${t.relevance.growth.t}:** ${t.relevance.growth.d}`)}
 ${sec(t.experience.title, t.experience.jobs.map((j) => `### ${j.role} – ${j.org}, ${j.place} (${j.from} – ${j.to || 'present'})\n${j.bullets.map((b) => `- ${b}`).join('\n')}`).join('\n\n'))}
 ${sec(t.experience.educationTitle, t.experience.education.map((e) => `- ${e.d} – ${e.o} (${e.y})`).join('\n'))}

@@ -193,6 +193,19 @@ const de = {
         img: '', cap: '',
       },
     ],
+    teamTitle: 'Teamprojekte · Erneuerbare Energien',
+    team: [
+      {
+        t: 'Industrielles Energieaudit', tag: 'Teamprojekt · 2017', ctx: 'Kurs Energiemanagement, University of Jordan',
+        d: 'Energieaudit einer großen Kunststoff- und Reinigungsmittelfabrik in Mafraq (95.000 m²): Begehung, Analyse von Stromrechnungen und Lasten, Energiesparmaßnahmen, vier Auswahlszenarien und ein Umsetzungsplan.',
+        facts: ['Aufschlüsselung von Energieverbrauch und -kosten', 'Effizienz- und Erneuerbare-Energien-Optionen', 'Maßnahmenplan mit festem Energieteam'],
+      },
+      {
+        t: 'Wettereinflüsse auf PV-Anlagen', tag: 'Teamprojekt · 2018', ctx: 'Kurs Photovoltaik, University of Jordan & TU Dresden',
+        d: 'Untersuchung, wie Hitze und Staub den PV-Ertrag senken – von der Zelle bis zur Anlage – mit Felddaten aus dem Nahen Osten und Gegenmaßnahmen.',
+        facts: ['Staub kann den Ertrag um bis zu 60% senken', 'Temperatur-, Kabel- und Diodenverluste', 'Neigung, Reinigung und Nachführung als Abhilfe'],
+      },
+    ],
     note: 'Kundennamen und kaufmännische Angaben sind aus Vertraulichkeitsgründen ausgelassen.',
   },
   relevance: {
@@ -464,6 +477,19 @@ const en: Dict = {
         d: 'Grid-tied carport (4.5 m height) offered in three phases of 21.3, 29.6 and 40.6 kWp, sized against the client’s meters.',
         facts: ['1,560 kWh/kWp/year specific yield', 'KOSTAL, ABB and SMA inverters', 'Azimuth 20°, tilt 5°'],
         img: '', cap: '',
+      },
+    ],
+    teamTitle: 'Team projects · Renewable energy',
+    team: [
+      {
+        t: 'Industrial energy audit', tag: 'Team project · 2017', ctx: 'Energy Management course, University of Jordan',
+        d: 'Energy audit of a large plastics and detergents factory in Mafraq (95,000 m² site): site visit, utility-bill and load analysis, energy-management opportunities, four selection scenarios and an implementation action plan.',
+        facts: ['Energy-use and cost breakdown', 'Efficiency and renewable-energy options', 'Action plan with a permanent energy team'],
+      },
+      {
+        t: 'Weather effects on PV systems', tag: 'Team project · 2018', ctx: 'Photovoltaic course, University of Jordan & TU Dresden',
+        d: 'Study of how heat and dust reduce PV output – from cell to plant level – with field data from the Middle East and mitigation measures.',
+        facts: ['Dust can cut output by up to 60%', 'Temperature, cable and diode losses', 'Tilt, cleaning and tracking as remedies'],
       },
     ],
     note: 'Client names and commercial figures are omitted for confidentiality.',
